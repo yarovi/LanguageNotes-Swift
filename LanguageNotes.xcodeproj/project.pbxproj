@@ -1,0 +1,554 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 110;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		EB74D71230B9A3E10008FDC5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EB74D6FC30B9A3E00008FDC5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EB74D70330B9A3E00008FDC5;
+			remoteInfo = LanguageNotes;
+		};
+		EB74D71C30B9A3E10008FDC5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EB74D6FC30B9A3E00008FDC5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EB74D70330B9A3E00008FDC5;
+			remoteInfo = LanguageNotes;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		EB74D70430B9A3E00008FDC5 /* LanguageNotes.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LanguageNotes.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EB74D71130B9A3E10008FDC5 /* LanguageNotesTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LanguageNotesTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EB74D71B30B9A3E10008FDC5 /* LanguageNotesUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LanguageNotesUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		EB74D70630B9A3E00008FDC5 /* LanguageNotes */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LanguageNotes;
+			sourceTree = "<group>";
+		};
+		EB74D71430B9A3E10008FDC5 /* LanguageNotesTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LanguageNotesTests;
+			sourceTree = "<group>";
+		};
+		EB74D71E30B9A3E10008FDC5 /* LanguageNotesUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LanguageNotesUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EB74D70130B9A3E00008FDC5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		EB74D70E30B9A3E10008FDC5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		EB74D71830B9A3E10008FDC5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		EB74D6FB30B9A3E00008FDC5 = {
+			isa = PBXGroup;
+			children = (
+				EB74D70630B9A3E00008FDC5 /* LanguageNotes */,
+				EB74D71430B9A3E10008FDC5 /* LanguageNotesTests */,
+				EB74D71E30B9A3E10008FDC5 /* LanguageNotesUITests */,
+				EB74D70530B9A3E00008FDC5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EB74D70530B9A3E00008FDC5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EB74D70430B9A3E00008FDC5 /* LanguageNotes.app */,
+				EB74D71130B9A3E10008FDC5 /* LanguageNotesTests.xctest */,
+				EB74D71B30B9A3E10008FDC5 /* LanguageNotesUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EB74D70330B9A3E00008FDC5 /* LanguageNotes */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EB74D72330B9A3E10008FDC5 /* Build configuration list for PBXNativeTarget "LanguageNotes" */;
+			buildPhases = (
+				EB74D70030B9A3E00008FDC5 /* Sources */,
+				EB74D70130B9A3E00008FDC5 /* Frameworks */,
+				EB74D70230B9A3E00008FDC5 /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				EB74D70630B9A3E00008FDC5 /* LanguageNotes */,
+			);
+			name = LanguageNotes;
+			productName = LanguageNotes;
+			productReference = EB74D70430B9A3E00008FDC5 /* LanguageNotes.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EB74D71030B9A3E10008FDC5 /* LanguageNotesTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EB74D72630B9A3E10008FDC5 /* Build configuration list for PBXNativeTarget "LanguageNotesTests" */;
+			buildPhases = (
+				EB74D70D30B9A3E10008FDC5 /* Sources */,
+				EB74D70E30B9A3E10008FDC5 /* Frameworks */,
+				EB74D70F30B9A3E10008FDC5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EB74D71330B9A3E10008FDC5 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EB74D71430B9A3E10008FDC5 /* LanguageNotesTests */,
+			);
+			name = LanguageNotesTests;
+			productName = LanguageNotesTests;
+			productReference = EB74D71130B9A3E10008FDC5 /* LanguageNotesTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EB74D71A30B9A3E10008FDC5 /* LanguageNotesUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EB74D72930B9A3E10008FDC5 /* Build configuration list for PBXNativeTarget "LanguageNotesUITests" */;
+			buildPhases = (
+				EB74D71730B9A3E10008FDC5 /* Sources */,
+				EB74D71830B9A3E10008FDC5 /* Frameworks */,
+				EB74D71930B9A3E10008FDC5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EB74D71D30B9A3E10008FDC5 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EB74D71E30B9A3E10008FDC5 /* LanguageNotesUITests */,
+			);
+			name = LanguageNotesUITests;
+			productName = LanguageNotesUITests;
+			productReference = EB74D71B30B9A3E10008FDC5 /* LanguageNotesUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EB74D6FC30B9A3E00008FDC5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2710;
+				LastUpgradeCheck = 2710;
+				TargetAttributes = {
+					EB74D70330B9A3E00008FDC5 = {
+						CreatedOnToolsVersion = 27.1;
+					};
+					EB74D71030B9A3E10008FDC5 = {
+						CreatedOnToolsVersion = 27.1;
+						TestTargetID = EB74D70330B9A3E00008FDC5;
+					};
+					EB74D71A30B9A3E10008FDC5 = {
+						CreatedOnToolsVersion = 27.1;
+						TestTargetID = EB74D70330B9A3E00008FDC5;
+					};
+				};
+			};
+			buildConfigurationList = EB74D6FF30B9A3E00008FDC5 /* Build configuration list for PBXProject "LanguageNotes" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = EB74D6FB30B9A3E00008FDC5;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EB74D70530B9A3E00008FDC5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EB74D70330B9A3E00008FDC5 /* LanguageNotes */,
+				EB74D71030B9A3E10008FDC5 /* LanguageNotesTests */,
+				EB74D71A30B9A3E10008FDC5 /* LanguageNotesUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EB74D70230B9A3E00008FDC5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		EB74D70F30B9A3E10008FDC5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		EB74D71930B9A3E10008FDC5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EB74D70030B9A3E00008FDC5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		EB74D70D30B9A3E10008FDC5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		EB74D71730B9A3E10008FDC5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EB74D71330B9A3E10008FDC5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EB74D70330B9A3E00008FDC5 /* LanguageNotes */;
+			targetProxy = EB74D71230B9A3E10008FDC5 /* PBXContainerItemProxy */;
+		};
+		EB74D71D30B9A3E10008FDC5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EB74D70330B9A3E00008FDC5 /* LanguageNotes */;
+			targetProxy = EB74D71C30B9A3E10008FDC5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		EB74D72130B9A3E10008FDC5 /* Debug configuration for PBXProject "LanguageNotes" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = U8K8P89J3D;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		EB74D72230B9A3E10008FDC5 /* Release configuration for PBXProject "LanguageNotes" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = U8K8P89J3D;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		EB74D72430B9A3E10008FDC5 /* Debug configuration for PBXNativeTarget "LanguageNotes" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = U8K8P89J3D;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.yasmani.net.LanguageNotes;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EB74D72530B9A3E10008FDC5 /* Release configuration for PBXNativeTarget "LanguageNotes" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = U8K8P89J3D;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.yasmani.net.LanguageNotes;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EB74D72730B9A3E10008FDC5 /* Debug configuration for PBXNativeTarget "LanguageNotesTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = U8K8P89J3D;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.yasmani.net.LanguageNotesTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LanguageNotes.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LanguageNotes";
+			};
+			name = Debug;
+		};
+		EB74D72830B9A3E10008FDC5 /* Release configuration for PBXNativeTarget "LanguageNotesTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = U8K8P89J3D;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.yasmani.net.LanguageNotesTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LanguageNotes.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LanguageNotes";
+			};
+			name = Release;
+		};
+		EB74D72A30B9A3E10008FDC5 /* Debug configuration for PBXNativeTarget "LanguageNotesUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = U8K8P89J3D;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.yasmani.net.LanguageNotesUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = LanguageNotes;
+			};
+			name = Debug;
+		};
+		EB74D72B30B9A3E10008FDC5 /* Release configuration for PBXNativeTarget "LanguageNotesUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = U8K8P89J3D;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.yasmani.net.LanguageNotesUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = LanguageNotes;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		EB74D6FF30B9A3E00008FDC5 /* Build configuration list for PBXProject "LanguageNotes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EB74D72130B9A3E10008FDC5 /* Debug configuration for PBXProject "LanguageNotes" */,
+				EB74D72230B9A3E10008FDC5 /* Release configuration for PBXProject "LanguageNotes" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		EB74D72330B9A3E10008FDC5 /* Build configuration list for PBXNativeTarget "LanguageNotes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EB74D72430B9A3E10008FDC5 /* Debug configuration for PBXNativeTarget "LanguageNotes" */,
+				EB74D72530B9A3E10008FDC5 /* Release configuration for PBXNativeTarget "LanguageNotes" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		EB74D72630B9A3E10008FDC5 /* Build configuration list for PBXNativeTarget "LanguageNotesTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EB74D72730B9A3E10008FDC5 /* Debug configuration for PBXNativeTarget "LanguageNotesTests" */,
+				EB74D72830B9A3E10008FDC5 /* Release configuration for PBXNativeTarget "LanguageNotesTests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		EB74D72930B9A3E10008FDC5 /* Build configuration list for PBXNativeTarget "LanguageNotesUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EB74D72A30B9A3E10008FDC5 /* Debug configuration for PBXNativeTarget "LanguageNotesUITests" */,
+				EB74D72B30B9A3E10008FDC5 /* Release configuration for PBXNativeTarget "LanguageNotesUITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EB74D6FC30B9A3E00008FDC5 /* Project object */;
+	validationLevel = 1;
+}
