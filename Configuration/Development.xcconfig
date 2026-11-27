@@ -1,0 +1,17 @@
+//
+//  Development.xcconfig
+//  LanguageNotes
+//
+//  Created by Yasmani Rosado on 27/11/26.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://developer.apple.com/documentation/xcode/adding-a-build-configuration-file-to-your-project
+DATA_SOURCE = mock
+
+SLASH = /
+
+LIST_URL = https:$(SLASH)$(SLASH)example.com/api/list
+SAVE_URL = https:$(SLASH)$(SLASH)example.com/api/save
+UPDATE_URL = https:$(SLASH)$(SLASH)example.com/api/update
+DELETE_URL = https:$(SLASH)$(SLASH)example.com/api/delete
