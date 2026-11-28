@@ -19,6 +19,27 @@ struct RootTabView: View {
             }
             .tabItem { Label("Vocabulario", systemImage: "book") }
             NavigationStack {
+                WordWorldView(store: store)
+            }
+            .tabItem { Label("Explorar", systemImage: "globe") }
+        }
+        .task { await store.loadIfNeeded() }
+    }
+}
+
+
+/*v1
+@MainActor
+struct RootTabView: View {
+    let store: VocabularyStore
+
+    var body: some View {
+        TabView {
+            NavigationStack {
+                VocabularyListView(store: store)
+            }
+            .tabItem { Label("Vocabulario", systemImage: "book") }
+            NavigationStack {
                 ContentUnavailableView("Word World", systemImage: "globe", description: Text("\(store.totalItems) palabras registradas. La esfera interactiva llegará en la siguiente etapa."))
                     .navigationTitle("Explorar")
             }
@@ -27,6 +48,8 @@ struct RootTabView: View {
         .task { await store.loadIfNeeded() }
     }
 }
+*/
+
 /* v0
 @MainActor
 struct RootTabView: View {

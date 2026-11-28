@@ -6,7 +6,7 @@
 //
 
 import Testing
-@testable import LanguageNotes
+@testable import App
 
 struct LanguageNotesTests {
 

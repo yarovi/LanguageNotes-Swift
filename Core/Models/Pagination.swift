@@ -7,7 +7,7 @@
 
 import Foundation
 
-struct Pagination: Codable, Equatable, Sendable {
+nonisolated struct Pagination: Codable, Equatable, Sendable {
     let page: Int
     let pageSize: Int
     let totalItems: Int
@@ -16,7 +16,7 @@ struct Pagination: Codable, Equatable, Sendable {
     var hasNextPage: Bool { page < totalPages }
 }
 
-struct LanguageNotesPage: Codable, Sendable {
+nonisolated struct LanguageNotesPage: Codable, Sendable {
     let success: Bool
     let data: [LanguageNote]
     let pagination: Pagination

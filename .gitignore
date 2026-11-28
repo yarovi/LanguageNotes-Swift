@@ -1,0 +1,40 @@
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+
+# Swift Package Manager
+.build/
+
+# Private configuration
+Secrets.xcconfig
+Local.xcconfig
+.env
+.env.*
+!.env.example
+
+# Certificates and private keys
+*.p12
+*.p8
+*.mobileprovision
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Logs
+*.log

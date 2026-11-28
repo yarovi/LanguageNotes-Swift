@@ -6,6 +6,10 @@
 	objectVersion = 110;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		EB74D78C30BA54780008FDC5 /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = EB74D78B30BA54780008FDC5 /* .gitignore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		EB74D71230B9A3E10008FDC5 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,12 +25,21 @@
 			remoteGlobalIDString = EB74D70330B9A3E00008FDC5;
 			remoteInfo = LanguageNotes;
 		};
+		EB74D77830B9E43C0008FDC5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EB74D6FC30B9A3E00008FDC5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EB74D70330B9A3E00008FDC5;
+			remoteInfo = App;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		EB74D70430B9A3E00008FDC5 /* App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = App.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		EB74D71130B9A3E10008FDC5 /* LanguageNotesTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LanguageNotesTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		EB74D71B30B9A3E10008FDC5 /* LanguageNotesUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LanguageNotesUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EB74D77430B9E43C0008FDC5 /* LanguageTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LanguageTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EB74D78B30BA54780008FDC5 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -83,6 +96,11 @@
 			path = Features;
 			sourceTree = "<group>";
 		};
+		EB74D77530B9E43C0008FDC5 /* LanguageTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LanguageTests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -101,12 +119,18 @@
 			files = (
 			);
 		};
+		EB74D77130B9E43C0008FDC5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		EB74D6FB30B9A3E00008FDC5 = {
 			isa = PBXGroup;
 			children = (
+				EB74D78B30BA54780008FDC5 /* .gitignore */,
 				EB74D75730B9CD950008FDC5 /* Features */,
 				EB74D73230B9A58F0008FDC5 /* docs */,
 				EB74D73130B9A57A0008FDC5 /* Data */,
@@ -115,6 +139,7 @@
 				EB74D70630B9A3E00008FDC5 /* App */,
 				EB74D71430B9A3E10008FDC5 /* LanguageNotesTests */,
 				EB74D71E30B9A3E10008FDC5 /* LanguageNotesUITests */,
+				EB74D77530B9E43C0008FDC5 /* LanguageTests */,
 				EB74D70530B9A3E00008FDC5 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -125,6 +150,7 @@
 				EB74D70430B9A3E00008FDC5 /* App.app */,
 				EB74D71130B9A3E10008FDC5 /* LanguageNotesTests.xctest */,
 				EB74D71B30B9A3E10008FDC5 /* LanguageNotesUITests.xctest */,
+				EB74D77430B9E43C0008FDC5 /* LanguageTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -197,6 +223,27 @@
 			productReference = EB74D71B30B9A3E10008FDC5 /* LanguageNotesUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		EB74D77330B9E43C0008FDC5 /* LanguageTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EB74D77A30B9E43C0008FDC5 /* Build configuration list for PBXNativeTarget "LanguageTests" */;
+			buildPhases = (
+				EB74D77030B9E43C0008FDC5 /* Sources */,
+				EB74D77130B9E43C0008FDC5 /* Frameworks */,
+				EB74D77230B9E43C0008FDC5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EB74D77930B9E43C0008FDC5 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EB74D77530B9E43C0008FDC5 /* LanguageTests */,
+			);
+			name = LanguageTests;
+			productName = LanguageTests;
+			productReference = EB74D77430B9E43C0008FDC5 /* LanguageTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -215,6 +262,10 @@
 						TestTargetID = EB74D70330B9A3E00008FDC5;
 					};
 					EB74D71A30B9A3E10008FDC5 = {
+						CreatedOnToolsVersion = 27.1;
+						TestTargetID = EB74D70330B9A3E00008FDC5;
+					};
+					EB74D77330B9E43C0008FDC5 = {
 						CreatedOnToolsVersion = 27.1;
 						TestTargetID = EB74D70330B9A3E00008FDC5;
 					};
@@ -237,6 +288,7 @@
 				EB74D70330B9A3E00008FDC5 /* App */,
 				EB74D71030B9A3E10008FDC5 /* LanguageNotesTests */,
 				EB74D71A30B9A3E10008FDC5 /* LanguageNotesUITests */,
+				EB74D77330B9E43C0008FDC5 /* LanguageTests */,
 			);
 		};
 /* End PBXProject section */
@@ -245,6 +297,7 @@
 		EB74D70230B9A3E00008FDC5 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
+				EB74D78C30BA54780008FDC5 /* .gitignore in Resources */,
 			);
 		};
 		EB74D70F30B9A3E10008FDC5 /* Resources */ = {
@@ -253,6 +306,11 @@
 			);
 		};
 		EB74D71930B9A3E10008FDC5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		EB74D77230B9E43C0008FDC5 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
 			);
@@ -275,6 +333,11 @@
 			files = (
 			);
 		};
+		EB74D77030B9E43C0008FDC5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -287,6 +350,11 @@
 			isa = PBXTargetDependency;
 			target = EB74D70330B9A3E00008FDC5 /* App */;
 			targetProxy = EB74D71C30B9A3E10008FDC5 /* PBXContainerItemProxy */;
+		};
+		EB74D77930B9E43C0008FDC5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EB74D70330B9A3E00008FDC5 /* App */;
+			targetProxy = EB74D77830B9E43C0008FDC5 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -500,7 +568,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LanguageNotes.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LanguageNotes";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/App.app/App";
 			};
 			name = Debug;
 		};
@@ -522,7 +590,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LanguageNotes.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LanguageNotes";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/App.app/App";
 			};
 			name = Release;
 		};
@@ -566,6 +634,48 @@
 			};
 			name = Release;
 		};
+		EB74D77B30B9E43C0008FDC5 /* Debug configuration for PBXNativeTarget "LanguageTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = U8K8P89J3D;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.yasmani.net.LanguageTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/App";
+			};
+			name = Debug;
+		};
+		EB74D77C30B9E43C0008FDC5 /* Release configuration for PBXNativeTarget "LanguageTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = U8K8P89J3D;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.yasmani.net.LanguageTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/App";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -598,6 +708,14 @@
 			buildConfigurations = (
 				EB74D72A30B9A3E10008FDC5 /* Debug configuration for PBXNativeTarget "LanguageNotesUITests" */,
 				EB74D72B30B9A3E10008FDC5 /* Release configuration for PBXNativeTarget "LanguageNotesUITests" */,
+			);
+			defaultConfigurationName = Debug;
+		};
+		EB74D77A30B9E43C0008FDC5 /* Build configuration list for PBXNativeTarget "LanguageTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EB74D77B30B9E43C0008FDC5 /* Debug configuration for PBXNativeTarget "LanguageTests" */,
+				EB74D77C30B9E43C0008FDC5 /* Release configuration for PBXNativeTarget "LanguageTests" */,
 			);
 			defaultConfigurationName = Debug;
 		};
